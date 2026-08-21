@@ -11,59 +11,6 @@
 # Summary
 Software Engineer focused on AI applications, backend systems, and distributed systems, with 6+ years building production software across fintech, mobile, backend, and developer automation. Hands-on with Python, TypeScript, Go, Flutter, observability, and high-traffic systems. Led data-critical migrations, shipped consumer products, and built AI agents for engineering automation and app-review analysis, owning problems from architecture and implementation through launch, reliability, and iteration.
 
-# Education
-## **Tera**
-*Brazil*
-
-
-*In progress*
-
-*Postgraduate Lato Sensu* *in* *Artificial Intelligence for Business*
-
-
-
-## **Tera**
-*Brazil*
-
-
-*In progress*
-
-*Professional Program* *in* *Product Discovery*
-
-
-
-## **Faculdade Full Cycle de Tecnologia - FCTech**
-*Brazil*
-
-
-*Feb 2025 – Aug 2025*
-
-*Postgraduate Lato Sensu* *in* *Advanced Go Development (Go Expert)*
-
-- Core topics: Go internals; concurrency/multithreading; APIs: gRPC, GraphQL; clean architecture; databases; Docker; Kubernetes
-
-
-
-## **Universidade Tecnológica Federal do Paraná - UTFPR**
-*Paraná, Brazil*
-
-
-*2019 – 2024*
-
-*Bachelor* *in* *Computer Engineering*
-
-
-
-## **Instituto Federal de Educação, Ciência e Tecnologia de São Paulo - IFSP**
-*São Paulo, Brazil*
-
-
-*2016 – 2018*
-
-*Technician* *in* *Mechatronics*
-
-
-
 # Skills
 **AI Engineering:** Python, LLM-powered Applications, AI Agents, LangGraph, LangChain, Automation Workflows
 
@@ -155,6 +102,59 @@ Software Engineer focused on AI applications, backend systems, and distributed s
 - Developed an AR app (Sky) and voice applications (Alexa/Google Actions) for Claro.
 
 - Contributed across cloud stacks (Azure, Google Cloud, Vercel) and data systems (Redis, MongoDB).
+
+
+
+# Education
+## **Tera**
+*Brazil*
+
+
+*In progress*
+
+*Postgraduate Lato Sensu* *in* *Artificial Intelligence for Business*
+
+
+
+## **Tera**
+*Brazil*
+
+
+*In progress*
+
+*Professional Program* *in* *Product Discovery*
+
+
+
+## **Faculdade Full Cycle de Tecnologia - FCTech**
+*Brazil*
+
+
+*Feb 2025 – Aug 2025*
+
+*Postgraduate Lato Sensu* *in* *Advanced Go Development (Go Expert)*
+
+- Core topics: Go internals; concurrency/multithreading; APIs: gRPC, GraphQL; clean architecture; databases; Docker; Kubernetes
+
+
+
+## **Universidade Tecnológica Federal do Paraná - UTFPR**
+*Paraná, Brazil*
+
+
+*2019 – 2024*
+
+*Bachelor* *in* *Computer Engineering*
+
+
+
+## **Instituto Federal de Educação, Ciência e Tecnologia de São Paulo - IFSP**
+*São Paulo, Brazil*
+
+
+*2016 – 2018*
+
+*Technician* *in* *Mechatronics*
 
 
 

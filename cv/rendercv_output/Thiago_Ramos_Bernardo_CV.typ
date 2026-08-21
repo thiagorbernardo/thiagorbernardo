@@ -104,95 +104,6 @@
 
 Software Engineer focused on AI applications, backend systems, and distributed systems, with 6+ years building production software across fintech, mobile, backend, and developer automation. Hands-on with Python, TypeScript, Go, Flutter, observability, and high-traffic systems. Led data-critical migrations, shipped consumer products, and built AI agents for engineering automation and app-review analysis, owning problems from architecture and implementation through launch, reliability, and iteration.
 
-== Education
-
-#education-entry(
-  [
-    #strong[Tera]
-
-    #emph[Postgraduate Lato Sensu] #emph[in] #emph[Artificial Intelligence for Business]
-
-  ],
-  [
-    #emph[Brazil]
-
-    #emph[In progress]
-
-  ],
-  main-column-second-row: [
-  ],
-)
-
-#education-entry(
-  [
-    #strong[Tera]
-
-    #emph[Professional Program] #emph[in] #emph[Product Discovery]
-
-  ],
-  [
-    #emph[Brazil]
-
-    #emph[In progress]
-
-  ],
-  main-column-second-row: [
-  ],
-)
-
-#education-entry(
-  [
-    #strong[Faculdade Full Cycle de Tecnologia - FCTech]
-
-    #emph[Postgraduate Lato Sensu] #emph[in] #emph[Advanced Go Development (Go Expert)]
-
-  ],
-  [
-    #emph[Brazil]
-
-    #emph[Feb 2025 – Aug 2025]
-
-  ],
-  main-column-second-row: [
-    - Core topics: Go internals; concurrency\/multithreading; APIs: gRPC, GraphQL; clean architecture; databases; Docker; Kubernetes
-
-  ],
-)
-
-#education-entry(
-  [
-    #strong[Universidade Tecnológica Federal do Paraná - UTFPR]
-
-    #emph[Bachelor] #emph[in] #emph[Computer Engineering]
-
-  ],
-  [
-    #emph[Paraná, Brazil]
-
-    #emph[2019 – 2024]
-
-  ],
-  main-column-second-row: [
-  ],
-)
-
-#education-entry(
-  [
-    #strong[Instituto Federal de Educação, Ciência e Tecnologia de São Paulo - IFSP]
-
-    #emph[Technician] #emph[in] #emph[Mechatronics]
-
-  ],
-  [
-    #emph[São Paulo, Brazil]
-
-    #emph[2016 – 2018]
-
-  ],
-  main-column-second-row: [
-  ],
-)
-
 == Skills
 
 #strong[AI Engineering:] Python, LLM-powered Applications, AI Agents, LangGraph, LangChain, Automation Workflows
@@ -321,6 +232,95 @@ Software Engineer focused on AI applications, backend systems, and distributed s
 
     - Contributed across cloud stacks (Azure, Google Cloud, Vercel) and data systems (Redis, MongoDB).
 
+  ],
+)
+
+== Education
+
+#education-entry(
+  [
+    #strong[Tera]
+
+    #emph[Postgraduate Lato Sensu] #emph[in] #emph[Artificial Intelligence for Business]
+
+  ],
+  [
+    #emph[Brazil]
+
+    #emph[In progress]
+
+  ],
+  main-column-second-row: [
+  ],
+)
+
+#education-entry(
+  [
+    #strong[Tera]
+
+    #emph[Professional Program] #emph[in] #emph[Product Discovery]
+
+  ],
+  [
+    #emph[Brazil]
+
+    #emph[In progress]
+
+  ],
+  main-column-second-row: [
+  ],
+)
+
+#education-entry(
+  [
+    #strong[Faculdade Full Cycle de Tecnologia - FCTech]
+
+    #emph[Postgraduate Lato Sensu] #emph[in] #emph[Advanced Go Development (Go Expert)]
+
+  ],
+  [
+    #emph[Brazil]
+
+    #emph[Feb 2025 – Aug 2025]
+
+  ],
+  main-column-second-row: [
+    - Core topics: Go internals; concurrency\/multithreading; APIs: gRPC, GraphQL; clean architecture; databases; Docker; Kubernetes
+
+  ],
+)
+
+#education-entry(
+  [
+    #strong[Universidade Tecnológica Federal do Paraná - UTFPR]
+
+    #emph[Bachelor] #emph[in] #emph[Computer Engineering]
+
+  ],
+  [
+    #emph[Paraná, Brazil]
+
+    #emph[2019 – 2024]
+
+  ],
+  main-column-second-row: [
+  ],
+)
+
+#education-entry(
+  [
+    #strong[Instituto Federal de Educação, Ciência e Tecnologia de São Paulo - IFSP]
+
+    #emph[Technician] #emph[in] #emph[Mechatronics]
+
+  ],
+  [
+    #emph[São Paulo, Brazil]
+
+    #emph[2016 – 2018]
+
+  ],
+  main-column-second-row: [
   ],
 )
 
