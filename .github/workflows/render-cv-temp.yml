@@ -4,6 +4,13 @@ on:
   push:
     branches:
       - feat/openai-applied-ai-cv
+  pull_request:
+    branches:
+      - master
+    types:
+      - opened
+      - synchronize
+      - reopened
 
 permissions:
   contents: write
