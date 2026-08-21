@@ -1,12 +1,14 @@
 // Import the rendercv function and all the refactored components
-#import "@preview/rendercv:0.1.0": *
+#import "@preview/rendercv:0.3.0": *
 
 // Apply the rendercv template with custom configuration
 #show: rendercv.with(
   name: "Thiago Ramos Bernardo",
+  title: "Thiago Ramos Bernardo - CV",
   footer: context { [#emph[Thiago Ramos Bernardo -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in Feb 2026] ],
+  top-note: [ #emph[Last updated in Aug 2026] ],
   locale-catalog-language: "en",
+  text-direction: ltr,
   page-size: "us-letter",
   page-top-margin: 1.5cm,
   page-bottom-margin: 1.5cm,
@@ -67,6 +69,7 @@
   entries-space-between-columns: 0.1cm,
   entries-allow-page-break: false,
   entries-short-second-row: false,
+  entries-degree-width: 1cm,
   entries-summary-space-left: 0cm,
   entries-summary-space-above: 0cm,
   entries-highlights-bullet:  "◦" ,
@@ -77,13 +80,15 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 2,
-    day: 13,
+    month: 8,
+    day: 21,
   ),
 )
 
 
 = Thiago Ramos Bernardo
+
+  #headline([Software Engineer — AI Applications, Backend & Distributed Systems])
 
 #connections(
   [Curitiba, Brazil],
@@ -97,7 +102,7 @@
 
 == Summary
 
-Full-Stack Software Engineer with expertise in TypeScript, Flutter and Go. Experienced in building scalable platforms, high-traffic APIs, and internal tools. Seeking to leverage background in distributed systems and data automation to improve developer experience.
+Software Engineer focused on AI applications, backend systems, and distributed systems, with 6+ years building production software across fintech, mobile, backend, and developer automation. Hands-on with Python, TypeScript, Go, Flutter, observability, and high-traffic systems. Led data-critical migrations, shipped consumer products, and built AI agents for engineering automation and app-review analysis, owning problems from architecture and implementation through launch, reliability, and iteration.
 
 == Education
 
@@ -134,8 +139,6 @@ Full-Stack Software Engineer with expertise in TypeScript, Flutter and Go. Exper
 
   ],
   main-column-second-row: [
-    - Relevant coursework: AWS Foundations; Image Processing; Backend Development
-
   ],
 )
 
@@ -158,17 +161,17 @@ Full-Stack Software Engineer with expertise in TypeScript, Flutter and Go. Exper
 
 == Skills
 
-#strong[Backend:] Go (Golang), Node.js (Express, NestJS), Python, REST APIs, gRPC, GraphQL, Clean Architecture, Microservices
+#strong[AI Engineering:] Python, LLM-powered Applications, AI Agents, LangGraph, LangChain, Automation Workflows
 
-#strong[Cloud\/DevOps:] Microsoft Azure, Docker, Kubernetes (K8s), CI\/CD Pipelines, Observability (OpenTelemetry), Sentry, Infrastructure as Code
+#strong[Backend:] Go (Golang), TypeScript, Node.js (Express, NestJS), Python, REST APIs, gRPC, GraphQL, Clean Architecture, Microservices
+
+#strong[Cloud\/Production:] Microsoft Azure, Docker, Kubernetes (K8s), CI\/CD Pipelines, Observability (OpenTelemetry), Sentry, Infrastructure as Code
 
 #strong[Mobile:] Flutter (Dart), iOS & Android Development, Mobile CI\/CD, App Store & Play Store Publishing
 
 #strong[Frontend:] React, TypeScript, JavaScript (ES6+), HTML5, CSS3, Responsive Web Design
 
-#strong[Databases:] PostgreSQL, MongoDB, Redis, Data Migration, PySpark, Scala
-
-#strong[Soft Skills:] Technical Leadership, Client Communication, Cross-functional Collaboration, Agile\/Scrum
+#strong[Data:] PostgreSQL, MongoDB, Redis, Data Migration, PySpark, Scala
 
 #strong[Languages:] Portuguese (Native), English (C2 - Fluent), French (A2 - Basic)
 
@@ -188,13 +191,13 @@ Full-Stack Software Engineer with expertise in TypeScript, Flutter and Go. Exper
 
   ],
   main-column-second-row: [
-    - Core development for payment and credit products (Pix transfers, Compre e Pague Depois) impacting millions of users; Flutter and Go services.
+    - Built AI agents for engineering automation and app-review analysis, turning repetitive team and product-feedback workflows into internal tooling.
+
+    - Core development for payment and credit products (Pix transfers, Compre e Pague Depois) impacting millions of users across Flutter and Go services.
 
     - Reduced app startup and navigation latency by \~10\% through mobile banking features in Flutter and Go.
 
-    - Integrated FaceTec in Flutter for biometric authentication and security; multiplatform and microservices architecture.
-
-    - Built AI agents for team automation and app review analysis.
+    - Integrated FaceTec in Flutter for biometric authentication and security across a multiplatform, microservices architecture.
 
     - Mentor interns and collaborate with multidisciplinary teams across Flutter, Go, React, and native mobile (Kotlin\/Java, Swift).
 
@@ -215,13 +218,13 @@ Full-Stack Software Engineer with expertise in TypeScript, Flutter and Go. Exper
 
   ],
   main-column-second-row: [
-    - Led backend architecture for Vivo Money, designing custom Typescript and Python automation scripts to validate data integrity during the migration of 500k+ users, resulting in zero critical data loss.
+    - Led backend architecture for Vivo Money, partnering with client stakeholders and designing TypeScript and Python automation to validate data integrity during the migration of 500k+ users, resulting in zero critical data loss.
 
-    - Point of contact for Flutter team (DM Card), raising app store rating from 3.6 to 4.7 via performance and UX improvements.
+    - Point of contact for the Flutter team at DM Card, raising app store rating from 3.6 to 4.7 through performance and UX improvements.
 
-    - Improved API reliability and performance across NodeJS\/Typescript services.
+    - Improved API reliability and performance across Node.js and TypeScript services.
 
-    - Built responsive web dashboards using React and TypeScript, integrating with Node.js backend services to visualize real-time transaction data.
+    - Built React and TypeScript dashboards backed by Node.js services to visualize real-time transaction data.
 
   ],
 )
@@ -242,7 +245,7 @@ Full-Stack Software Engineer with expertise in TypeScript, Flutter and Go. Exper
   main-column-second-row: [
     - Delivered high-traffic APIs with robust validation, security, and scalability (OAuth, OWASP).
 
-    - Supported cross-squad initiatives by building internal tools with Python and Node.js to unblock releases and monitor system health.
+    - Built internal tools with Python and Node.js to unblock releases, automate operational workflows, and monitor system health across squads.
 
   ],
 )
@@ -261,7 +264,7 @@ Full-Stack Software Engineer with expertise in TypeScript, Flutter and Go. Exper
 
   ],
   main-column-second-row: [
-    - Built and maintained NodeJS services; contributed to data pipelines (PySpark\/Scala).
+    - Built and maintained Node.js services and contributed to data pipelines using PySpark and Scala.
 
   ],
 )
@@ -280,9 +283,9 @@ Full-Stack Software Engineer with expertise in TypeScript, Flutter and Go. Exper
 
   ],
   main-column-second-row: [
-    - Developed an AR app (Sky) and voice apps (Alexa\/Google Actions) for Claro.
+    - Developed an AR app (Sky) and voice applications (Alexa\/Google Actions) for Claro.
 
-    - Contributed across cloud stacks (Azure, Google Cloud, Vercel) and data (Redis, MongoDB).
+    - Contributed across cloud stacks (Azure, Google Cloud, Vercel) and data systems (Redis, MongoDB).
 
   ],
 )
@@ -331,56 +334,11 @@ Full-Stack Software Engineer with expertise in TypeScript, Flutter and Go. Exper
 
   ],
   main-column-second-row: [
-    - Mobile app for the Brazilian market providing pantry inventory tracking, expiration alerts, and smart shopping list features. Built with Flutter for mobile and NestJS backend on cloud infrastructure.
+    - Founded and built a consumer mobile product from concept through production, owning product decisions, Flutter and NestJS architecture, cloud deployment, observability, analytics, monetization, and release operations.
+
+    - Built pantry inventory, expiration alerts, smart shopping lists, and household workflows for the Brazilian market.
 
     - Available on #link("https://play.google.com/store/apps/details?id=com.ramosbernardo.pantry_trackr")[Google Play Store] and #link("https://apps.apple.com/br/app/armazena%C3%AD/id6451331899")[Apple App Store]
-
-  ],
-)
-
-== Key Achievements
-
-#regular-entry(
-  [
-    #strong[Vivo Money]
-
-  ],
-  [
-    #emph[Backend Developer (1 year)]
-
-  ],
-  main-column-second-row: [
-    - Migrated 500k+ users with zero critical data loss; led backend architecture with client stakeholders.
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[DM Card]
-
-  ],
-  [
-    #emph[Flutter Developer (6 months)]
-
-  ],
-  main-column-second-row: [
-    - Led 3 developers; improved app rating from 3.6 to 4.7 via performance and UX optimizations.
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Banco Pan]
-
-  ],
-  [
-    #emph[Flutter Developer (6 months)]
-
-  ],
-  main-column-second-row: [
-    - Delivered financing features in client-native stacks; improved release cadence and collaboration.
 
   ],
 )
