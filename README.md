@@ -1,6 +1,6 @@
 # Thiago Ramos Bernardo
 
-**Full-Stack Software Engineer — TypeScript, Flutter, Go**
+**Software Engineer — AI Applications, Backend & Distributed Systems**
 
 [LinkedIn](https://linkedin.com/in/thiagorbernardo) · [Email](mailto:thiago.ramos.bernardo@gmail.com) · [Website](https://armazenai.app.br/) · [CV (PDF)](./cv/rendercv_output/Thiago_Ramos_Bernardo_CV.pdf) · [CV source (YAML)](./cv/Thiago_Ramos_CV.yaml)
 
@@ -8,30 +8,32 @@
 
 ## About
 
-Full-Stack Software Engineer with expertise in TypeScript, Flutter, and Go. I build scalable platforms, high-traffic APIs, and internal tools. Focused on distributed systems and data automation to improve developer experience.
+Software Engineer focused on AI applications, backend systems, and distributed systems. I build production software across fintech, mobile, backend, and developer automation, with hands-on experience in Python, TypeScript, Go, Flutter, observability, and high-traffic systems.
 
 Based in **Curitiba, Brazil**. Currently at [iFood](https://www.linkedin.com/company/ifood-/).
 
 ## Highlights
 
-- **iFood** — Flutter and Go for mobile banking; ~10% latency reduction; observability and tracing for faster incident detection.
-- **Vivo Money (CI&T)** — Led backend for 500k+ user migration, zero critical data loss; TypeScript and Python automation.
-- **DM Card (CI&T)** — Flutter tech lead; raised app store rating from 3.6 to 4.7 via performance and UX improvements.
-- **CI&T** — High-traffic APIs (OAuth, OWASP); Python/Node.js internal tools; React/TypeScript dashboards.
-- **Dextra** — Node.js services; data pipelines (PySpark/Scala); AR app and voice apps (Alexa/Google Actions) for Claro.
+- **iFood** — AI agents for engineering automation and app-review analysis; Flutter and Go for payment and credit products used by millions; ~10% startup/navigation latency reduction.
+- **Vivo Money (CI&T)** — Led backend architecture for a 500k+ user migration with zero critical data loss; TypeScript and Python automation with client stakeholders.
+- **DM Card (CI&T)** — Flutter technical point of contact; raised app store rating from 3.6 to 4.7 through performance and UX improvements.
+- **CI&T** — High-traffic APIs (OAuth, OWASP); Python/Node.js internal tooling and automation; React/TypeScript transaction dashboards.
+- **Dextra** — Node.js services; PySpark/Scala data pipelines; AR and voice applications for Claro.
 
 ## Featured project
 
-**[Armazenaí](https://armazenai.app.br/)** — Mobile app for the Brazilian market: pantry inventory, expiration alerts, smart shopping list. Flutter + NestJS. [Google Play](https://play.google.com/store/apps/details?id=com.ramosbernardo.pantry_trackr) · [App Store](https://apps.apple.com/br/app/armazena%C3%AD/id6451331899)
+**[Armazenaí](https://armazenai.app.br/)** — Consumer product I founded and built from concept through production, owning product decisions, Flutter and NestJS architecture, cloud deployment, observability, analytics, monetization, and release operations. [Google Play](https://play.google.com/store/apps/details?id=com.ramosbernardo.pantry_trackr) · [App Store](https://apps.apple.com/br/app/armazena%C3%AD/id6451331899)
 
 ## Tech stack
 
-| Backend | Mobile | Cloud / DevOps | Data |
-|---------|--------|----------------|------|
-| Go, Node.js (Express, NestJS), Python, gRPC, GraphQL | Flutter (Dart), iOS & Android | Azure, Docker, Kubernetes, CI/CD, OpenTelemetry, Sentry | PostgreSQL, MongoDB, Redis, PySpark |
+**AI / Automation:** Python, AI agents, LLM-powered applications, LangGraph, LangChain
+
+| Backend | Mobile | Cloud / Production | Data |
+|---------|--------|--------------------|------|
+| Go, TypeScript, Node.js (Express, NestJS), Python, gRPC, GraphQL | Flutter (Dart), iOS & Android | Azure, Docker, Kubernetes, CI/CD, OpenTelemetry, Sentry | PostgreSQL, MongoDB, Redis, PySpark |
 
 **Frontend:** React, TypeScript, JavaScript, HTML5, CSS3
 
 ---
 
-*Ask me about Node.js, Flutter, Go, or Raspberry Pi. I really love Star Wars.*
+*Ask me about AI agents, backend systems, Flutter, Go, or Raspberry Pi. I really love Star Wars.*
