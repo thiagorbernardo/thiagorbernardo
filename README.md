@@ -8,7 +8,7 @@
 
 ## About
 
-Software Engineer focused on AI applications, backend systems, and distributed systems. I build production software across fintech, mobile, backend, and developer automation, with hands-on experience in Python, TypeScript, Go, Flutter, observability, and high-traffic systems.
+Software Engineer focused on AI applications, backend systems, and distributed systems. I build production software across fintech, mobile, backend, and developer automation, with hands-on experience in Python, TypeScript, Go, Flutter, observability, reliability, and high-traffic systems.
 
 Based in **Curitiba, Brazil**. Currently at [iFood](https://www.linkedin.com/company/ifood-/).
 
