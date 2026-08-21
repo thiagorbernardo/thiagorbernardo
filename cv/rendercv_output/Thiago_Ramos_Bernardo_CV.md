@@ -12,6 +12,26 @@
 Software Engineer focused on AI applications, backend systems, and distributed systems, with 6+ years building production software across fintech, mobile, backend, and developer automation. Hands-on with Python, TypeScript, Go, Flutter, observability, and high-traffic systems. Led data-critical migrations, shipped consumer products, and built AI agents for engineering automation and app-review analysis, owning problems from architecture and implementation through launch, reliability, and iteration.
 
 # Education
+## **Tera**
+*Brazil*
+
+
+*In progress*
+
+*Postgraduate Lato Sensu* *in* *Artificial Intelligence for Business*
+
+
+
+## **Tera**
+*Brazil*
+
+
+*In progress*
+
+*Professional Program* *in* *Product Discovery*
+
+
+
 ## **Faculdade Full Cycle de Tecnologia - FCTech**
 *Brazil*
 
