@@ -13,37 +13,6 @@ cv:
   sections:
     summary:
       - Software Engineer focused on AI applications, backend systems, and distributed systems, with 6+ years building production software across fintech, mobile, backend, and developer automation. Hands-on with Python, TypeScript, Go, Flutter, observability, and high-traffic systems. Led data-critical migrations, shipped consumer products, and built AI agents for engineering automation and app-review analysis, owning problems from architecture and implementation through launch, reliability, and iteration.
-    education:
-      - institution: Tera
-        area: Artificial Intelligence for Business
-        degree: Postgraduate Lato Sensu
-        date: In progress
-        location: Brazil
-      - institution: Tera
-        area: Product Discovery
-        degree: Professional Program
-        date: In progress
-        location: Brazil
-      - institution: Faculdade Full Cycle de Tecnologia - FCTech
-        area: Advanced Go Development (Go Expert)
-        degree: Postgraduate Lato Sensu
-        start_date: 2025-02
-        end_date: 2025-08
-        location: Brazil
-        highlights:
-          - "Core topics: Go internals; concurrency/multithreading; APIs: gRPC, GraphQL; clean architecture; databases; Docker; Kubernetes"
-      - institution: Universidade Tecnológica Federal do Paraná - UTFPR
-        area: Computer Engineering
-        degree: Bachelor
-        start_date: 2019
-        end_date: 2024
-        location: Paraná, Brazil
-      - institution: Instituto Federal de Educação, Ciência e Tecnologia de São Paulo - IFSP
-        area: Mechatronics
-        degree: Technician
-        start_date: 2016
-        end_date: 2018
-        location: São Paulo, Brazil
     skills:
       - label: AI Engineering
         details: Python, LLM-powered Applications, AI Agents, LangGraph, LangChain, Automation Workflows
@@ -104,6 +73,37 @@ cv:
         highlights:
           - Developed an AR app (Sky) and voice applications (Alexa/Google Actions) for Claro.
           - Contributed across cloud stacks (Azure, Google Cloud, Vercel) and data systems (Redis, MongoDB).
+    education:
+      - institution: Tera
+        area: Artificial Intelligence for Business
+        degree: Postgraduate Lato Sensu
+        date: In progress
+        location: Brazil
+      - institution: Tera
+        area: Product Discovery
+        degree: Professional Program
+        date: In progress
+        location: Brazil
+      - institution: Faculdade Full Cycle de Tecnologia - FCTech
+        area: Advanced Go Development (Go Expert)
+        degree: Postgraduate Lato Sensu
+        start_date: 2025-02
+        end_date: 2025-08
+        location: Brazil
+        highlights:
+          - "Core topics: Go internals; concurrency/multithreading; APIs: gRPC, GraphQL; clean architecture; databases; Docker; Kubernetes"
+      - institution: Universidade Tecnológica Federal do Paraná - UTFPR
+        area: Computer Engineering
+        degree: Bachelor
+        start_date: 2019
+        end_date: 2024
+        location: Paraná, Brazil
+      - institution: Instituto Federal de Educação, Ciência e Tecnologia de São Paulo - IFSP
+        area: Mechatronics
+        degree: Technician
+        start_date: 2016
+        end_date: 2018
+        location: São Paulo, Brazil
     certifications:
       - name: "LangGraph - Develop LLM powered AI agents with LangGraph"
         location: Udemy
