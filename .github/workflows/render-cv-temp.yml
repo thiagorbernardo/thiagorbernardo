@@ -36,6 +36,12 @@ jobs:
       - name: Render CV
         run: rendercv render cv/Thiago_Ramos_CV.yaml
 
+      - name: Upload rendered CV for QA
+        uses: actions/upload-artifact@v4
+        with:
+          name: cv-render-check
+          path: cv/rendercv_output
+
       - name: Commit rendered outputs
         run: |
           git config user.name "github-actions[bot]"
