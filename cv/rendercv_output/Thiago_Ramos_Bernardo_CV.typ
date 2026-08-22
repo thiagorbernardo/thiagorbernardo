@@ -81,7 +81,7 @@
   date: datetime(
     year: 2026,
     month: 8,
-    day: 21,
+    day: 22,
   ),
 )
 
@@ -242,23 +242,6 @@ Software Engineer focused on AI applications, backend systems, and distributed s
     #strong[Tera]
 
     #emph[Postgraduate Lato Sensu] #emph[in] #emph[Artificial Intelligence for Business]
-
-  ],
-  [
-    #emph[Brazil]
-
-    #emph[In progress]
-
-  ],
-  main-column-second-row: [
-  ],
-)
-
-#education-entry(
-  [
-    #strong[Tera]
-
-    #emph[Professional Program] #emph[in] #emph[Product Discovery]
 
   ],
   [

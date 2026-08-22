@@ -116,16 +116,6 @@ Software Engineer focused on AI applications, backend systems, and distributed s
 
 
 
-## **Tera**
-*Brazil*
-
-
-*In progress*
-
-*Professional Program* *in* *Product Discovery*
-
-
-
 ## **Faculdade Full Cycle de Tecnologia - FCTech**
 *Brazil*
 
